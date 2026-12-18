@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Tommy"
+    },
+    {
+      "name": "Null",
+      "id": "ZSZ1mY13e4Y"
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "title": "Lorem ipsum dolor sit amet",
+      "user_id": 1
+    },
+    {
+      "title": "One",
+      "user_id": "ZSZ1mY13e4Y",
+      "id": "-3fr9RV6RtQ"
+    },
+    {
+      "title": "Two",
+      "user_id": "ZSZ1mY13e4Y",
+      "id": "7y3tufcUOTc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
